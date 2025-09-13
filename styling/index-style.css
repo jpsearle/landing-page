@@ -8,9 +8,11 @@ body {
 .content-container {
   display: flex;
   justify-content: space-between;
+  gap: 20px;
   width: 700px;
   margin: 0 auto;
   font-family: "Roboto", sans-serif;
+  flex-grow: 0;
 }
 
 #navbar {
@@ -24,7 +26,6 @@ body {
 .logo {
   font-size: 24px;
   color: #f9faf8;
-  font-weight: 900;
 }
 ul.links {
   display: flex;
@@ -42,12 +43,31 @@ ul.links a {
 #hero {
   background-color: #1f2937;
 }
+#hero .content-container {
+  padding: 64px 0;
+}
 #hero h2 {
   color: #f9faf8;
+  font-size: 48px;
+  font-weight: 900;
 }
 #hero p {
   color: #e5e7eb;
+  font-size: 18px;
 }
+#hero .content-container > div {
+  width: 50%;
+}
+#hero .content-container > .image {
+  background-color: #6d747d;
+}
+#hero .content-container > .image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
 
 /* button.sign-up {}
 .quote {}
