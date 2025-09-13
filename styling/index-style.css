@@ -37,7 +37,6 @@ ul.links {
 ul.links a {
   text-decoration: none;
   color: unset; /* Allows inheritance */
-  font-family: "Roboto", sans-serif;
 }
 
 #hero {
@@ -67,10 +66,16 @@ ul.links a {
   align-items: center;
 }
 
+button.sign-up {
+  background-color: #3b82f6;
+  color: #f9faf8;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 24px;
+}
 
 
-/* button.sign-up {}
-.quote {}
+/* .quote {}
 .quote-text {}
 .quote-attribution {}
 .callout {} */
