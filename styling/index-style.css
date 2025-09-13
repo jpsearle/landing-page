@@ -1,15 +1,16 @@
+body {
+  margin: 0;
+}
+
 .container {
   display: flex;
   justify-content: space-between;
-  margin: 0 auto;
-  padding: 20px 0;
-  width: 600px;
+  padding: 20px 40px;
 }
 
 #navbar {
   display: flex;
-  justify-content: space-between;
-  padding: 0;
+  align-items: center;
   background-color: #1f2937;
 }
 .logo {
@@ -18,10 +19,17 @@
   font-weight: 900;
   font-family: "Roboto", sans-serif;
 }
-.links {
+ul.links {
   display: flex;
   gap: 24px;
-  color: white;
+  color: #e5e7eb;
+  font-size: 18px;
+  list-style: none;
+}
+ul.links a {
+  text-decoration: none;
+  color: unset; /* Allows inheritance */
+  font-family: "Roboto", sans-serif;
 }
 
 
