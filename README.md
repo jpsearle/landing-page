@@ -1,0 +1,1 @@
+My implementation of The Odin Project’s “Landing Page” project found at: `The Odin Project > Foundations > Flexbox > Project: Landing Page`.
