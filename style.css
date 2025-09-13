@@ -13,7 +13,6 @@ body {
   box-sizing: border-box;
   margin: 0 auto;
   font-family: "Roboto", sans-serif;
-  flex-grow: 0;
 }
 
 #navbar {
@@ -86,6 +85,35 @@ button.sign-up {
 }
 #random-information .content-container {
   padding: 20px 40px;
+}
+#random-information figure {
+  text-align: center;
+  color: #565656; /* This colour isn’t given */
+  margin: 10px;
+}
+#random-information img {
+  border-radius: 10px;
+  border: 2px solid #3b82f6;
+  width: 100%;
+}
+
+#quote {
+  background-color: #e5e7eb;
+}
+#quote .content-container {
+  display: block; /* Removes the default `display: flex` */
+  padding: 60px 80px;
+  color: #1f2937;
+  font-size: 18px;
+}
+#quote p:not(.quote-attribution) {
+  font-size: 36px;
+  font-weight: 300;
+  font-style: italic;
+}
+#quote p.quote-attribution {
+  text-align: right;
+  font-weight: 900;
 }
 
 
