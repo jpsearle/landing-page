@@ -10,6 +10,7 @@ body {
   justify-content: space-between;
   gap: 20px;
   width: 700px;
+  box-sizing: border-box;
   margin: 0 auto;
   font-family: "Roboto", sans-serif;
   flex-grow: 0;
@@ -25,6 +26,7 @@ body {
 
 .logo {
   font-size: 24px;
+  font-weight: 900;
   color: #f9faf8;
 }
 ul.links {
@@ -65,13 +67,25 @@ ul.links a {
   justify-content: center;
   align-items: center;
 }
-
 button.sign-up {
   background-color: #3b82f6;
   color: #f9faf8;
   border: none;
   border-radius: 6px;
   padding: 6px 24px;
+}
+
+#random-information {
+  padding: 20px 0;
+}
+#random-information h2 {
+  margin: auto;
+  font-size: 36px;
+  font-weight: 900;
+  color: #1f2937;
+}
+#random-information .content-container {
+  padding: 20px 40px;
 }
 
 
