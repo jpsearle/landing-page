@@ -115,12 +115,19 @@ button.sign-up {
   text-align: right;
   font-weight: 900;
 }
-
-
-/* .quote {}
-.quote-text {}
-.quote-attribution {}
-.callout {} */
+#callout.box-container {
+  padding: 60px 0;
+}
+#callout .content-container {
+  background-color: #3b82f6;
+  border-radius: 10px;
+  padding: 20px 60px;
+  color: #f9faf8;
+}
+#callout button.sign-up {
+  border: 2px solid white;
+  align-self: center;
+}
 
 #footer {
   background-color: #1f2937;
