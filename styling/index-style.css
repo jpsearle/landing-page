@@ -10,12 +10,12 @@ body {
   justify-content: space-between;
   width: 700px;
   margin: 0 auto;
+  font-family: "Roboto", sans-serif;
 }
 
 #navbar {
   background-color: #1f2937;
 }
-
 #navbar .content-container {
   display: flex;
   align-items: center;
@@ -25,7 +25,6 @@ body {
   font-size: 24px;
   color: #f9faf8;
   font-weight: 900;
-  font-family: "Roboto", sans-serif;
 }
 ul.links {
   display: flex;
@@ -47,3 +46,13 @@ ul.links a {
 .quote-text {}
 .quote-attribution {}
 .callout {} */
+
+#footer {
+  background-color: #1f2937;
+  color: #f9faf8;
+}
+
+#footer p {
+  margin: 0 auto;
+  padding: 32px 0;
+}
